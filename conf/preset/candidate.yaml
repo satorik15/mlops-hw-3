@@ -1,0 +1,5 @@
+preset: candidate
+config_version: candidate-v1
+search:
+  strategy: candidate
+  rerank: true

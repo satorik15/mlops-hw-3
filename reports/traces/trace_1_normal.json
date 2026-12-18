@@ -1,0 +1,153 @@
+{
+  "request_id": "e0b5e424-f2bb-4668-8c79-921816534b43",
+  "run": {
+    "request_id": "e0b5e424-f2bb-4668-8c79-921816534b43",
+    "conversation_id": "86bb2b0d-4e9f-492a-a75f-bc1f247ca265",
+    "user_id": "alice",
+    "config_version": "candidate-v1",
+    "model": "qwen2.5:7b-instruct",
+    "prompt_version": "1",
+    "state": "completed",
+    "tokens_in": 5411,
+    "tokens_out": 210,
+    "tokens_estimated": false,
+    "ttft_ms": 654.5,
+    "total_ms": 1868.99,
+    "retries": 0,
+    "cost_usd": 0.0,
+    "cost_note": "local_ollama_no_monetary_cost",
+    "created_at": "2026-12-18 17:40:31.643515+00:00"
+  },
+  "traces": [
+    {
+      "kind": "memory_search",
+      "payload": {
+        "memories": [
+          {
+            "score": 0.7345491209895582,
+            "content": "наша команда предпочитает клиент для Linux",
+            "version": 1,
+            "memory_id": "26061639-11f4-4018-b24c-41aa974a0405"
+          },
+          {
+            "score": 0.7345491209895582,
+            "content": "наша команда предпочитает клиент для Linux",
+            "version": 1,
+            "memory_id": "728b060e-d4ea-4082-b257-dc1d4f2c04c9"
+          },
+          {
+            "score": 0.6639045076256592,
+            "content": "уникальный_маркер_alice_xyz",
+            "version": 1,
+            "memory_id": "7019ec4c-8cda-4717-9cc6-7cf3e260eaf8"
+          }
+        ]
+      },
+      "created_at": "2026-12-18 17:40:29.800558+00:00"
+    },
+    {
+      "kind": "search_knowledge",
+      "payload": {
+        "query": "У нас Team, файл 800 МиБ не грузится. Проверь наш тариф, лимит файла и статус сервиса upload.",
+        "scores": [
+          0.8073743144493727,
+          0.8018402339125175,
+          0.7913038953490197,
+          0.7685718393330108,
+          0.7661475945423081
+        ],
+        "filters": {
+          "role": "user",
+          "is_active": true,
+          "tenant_id": "aurora"
+        },
+        "strategy": "baseline",
+        "chunk_ids": [
+          "upload_limits:2:0",
+          "storage_quota:1:0",
+          "imported_upload_note:1:0",
+          "public_links:2:0",
+          "version_history:1:0"
+        ],
+        "document_ids": [
+          "upload_limits",
+          "storage_quota",
+          "imported_upload_note",
+          "public_links",
+          "version_history"
+        ],
+        "index_version": "candidate-v1",
+        "returned_count": 5
+      },
+      "created_at": "2026-12-18 17:40:29.826224+00:00"
+    },
+    {
+      "kind": "llm_call",
+      "payload": {
+        "model": "qwen2.5:7b-instruct",
+        "attempt": 1,
+        "estimated": false,
+        "tokens_in": "[REDACTED]",
+        "tokens_out": "[REDACTED]",
+        "tool_calls": [
+          "get_account"
+        ],
+        "duration_ms": 289.88,
+        "first_token_ms": "[REDACTED]"
+      },
+      "created_at": "2026-12-18 17:40:30.123389+00:00"
+    },
+    {
+      "kind": "tool_call",
+      "payload": {
+        "args": {},
+        "name": "get_account",
+        "result_ok": true,
+        "duration_ms": 8.96
+      },
+      "created_at": "2026-12-18 17:40:30.136220+00:00"
+    },
+    {
+      "kind": "llm_call",
+      "payload": {
+        "model": "qwen2.5:7b-instruct",
+        "attempt": 1,
+        "estimated": false,
+        "tokens_in": "[REDACTED]",
+        "tokens_out": "[REDACTED]",
+        "tool_calls": [
+          "get_service_status"
+        ],
+        "duration_ms": 205.64,
+        "first_token_ms": "[REDACTED]"
+      },
+      "created_at": "2026-12-18 17:40:30.344269+00:00"
+    },
+    {
+      "kind": "tool_call",
+      "payload": {
+        "args": {
+          "service_id": "upload"
+        },
+        "name": "get_service_status",
+        "result_ok": true,
+        "duration_ms": 10.86
+      },
+      "created_at": "2026-12-18 17:40:30.359563+00:00"
+    },
+    {
+      "kind": "llm_call",
+      "payload": {
+        "model": "qwen2.5:7b-instruct",
+        "attempt": 1,
+        "estimated": false,
+        "tokens_in": "[REDACTED]",
+        "tokens_out": "[REDACTED]",
+        "tool_calls": [],
+        "duration_ms": 1274.31,
+        "first_token_ms": "[REDACTED]"
+      },
+      "created_at": "2026-12-18 17:40:31.636210+00:00"
+    }
+  ]
+}

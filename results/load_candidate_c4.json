@@ -1,0 +1,162 @@
+{
+  "config": "candidate",
+  "concurrency": 4,
+  "n": 30,
+  "success_rate": 1.0,
+  "p50_ms": 1917.11,
+  "p95_ms": 3274.95,
+  "wall_s": 17.75,
+  "throughput_rps": 1.69,
+  "raw": [
+    {
+      "ok": true,
+      "latency_ms": 675.85,
+      "status": 200
+    },
+    {
+      "ok": true,
+      "latency_ms": 2689.34,
+      "status": 200
+    },
+    {
+      "ok": true,
+      "latency_ms": 3028.82,
+      "status": 200
+    },
+    {
+      "ok": true,
+      "latency_ms": 1771.66,
+      "status": 200
+    },
+    {
+      "ok": true,
+      "latency_ms": 1492.58,
+      "status": 200
+    },
+    {
+      "ok": true,
+      "latency_ms": 3274.95,
+      "status": 200
+    },
+    {
+      "ok": true,
+      "latency_ms": 3197.9,
+      "status": 200
+    },
+    {
+      "ok": true,
+      "latency_ms": 1427.78,
+      "status": 200
+    },
+    {
+      "ok": true,
+      "latency_ms": 1489.1,
+      "status": 200
+    },
+    {
+      "ok": true,
+      "latency_ms": 3251.01,
+      "status": 200
+    },
+    {
+      "ok": true,
+      "latency_ms": 3186.84,
+      "status": 200
+    },
+    {
+      "ok": true,
+      "latency_ms": 1405.23,
+      "status": 200
+    },
+    {
+      "ok": true,
+      "latency_ms": 1481.38,
+      "status": 200
+    },
+    {
+      "ok": true,
+      "latency_ms": 3269.76,
+      "status": 200
+    },
+    {
+      "ok": true,
+      "latency_ms": 3212.55,
+      "status": 200
+    },
+    {
+      "ok": true,
+      "latency_ms": 1425.89,
+      "status": 200
+    },
+    {
+      "ok": true,
+      "latency_ms": 1497.36,
+      "status": 200
+    },
+    {
+      "ok": true,
+      "latency_ms": 3282.74,
+      "status": 200
+    },
+    {
+      "ok": true,
+      "latency_ms": 3202.86,
+      "status": 200
+    },
+    {
+      "ok": true,
+      "latency_ms": 1439.6,
+      "status": 200
+    },
+    {
+      "ok": true,
+      "latency_ms": 1503.65,
+      "status": 200
+    },
+    {
+      "ok": true,
+      "latency_ms": 3245.54,
+      "status": 200
+    },
+    {
+      "ok": true,
+      "latency_ms": 3178.75,
+      "status": 200
+    },
+    {
+      "ok": true,
+      "latency_ms": 1416.56,
+      "status": 200
+    },
+    {
+      "ok": true,
+      "latency_ms": 1483.39,
+      "status": 200
+    },
+    {
+      "ok": true,
+      "latency_ms": 3241.28,
+      "status": 200
+    },
+    {
+      "ok": true,
+      "latency_ms": 3157.12,
+      "status": 200
+    },
+    {
+      "ok": true,
+      "latency_ms": 1425.58,
+      "status": 200
+    },
+    {
+      "ok": true,
+      "latency_ms": 1485.73,
+      "status": 200
+    },
+    {
+      "ok": true,
+      "latency_ms": 1917.11,
+      "status": 200
+    }
+  ]
+}

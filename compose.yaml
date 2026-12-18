@@ -1,0 +1,65 @@
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_USER: nimbus
+      POSTGRES_PASSWORD: nimbus
+      POSTGRES_DB: nimbus
+    ports: ["5432:5432"]
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U nimbus -d nimbus"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+
+  domain_service:
+    build: ./domain_service
+    ports: ["8001:8001"]
+    environment:
+      DB_DSN: postgresql://nimbus:nimbus@postgres:5432/nimbus
+      SERVICE_STATE_PATH: /data/service_state.json
+    volumes: ["./data:/data:ro"]
+    depends_on:
+      postgres: {condition: service_healthy}
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request,sys; sys.exit(0 if urllib.request.urlopen('http://localhost:8001/health').status==200 else 1)"]
+      interval: 5s
+      timeout: 3s
+      retries: 15
+
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports: ["8000:8000"]
+    environment:
+      DB_DSN: postgresql://nimbus:nimbus@postgres:5432/nimbus
+      DOMAIN_SERVICE_URL: http://domain_service:8001
+      OLLAMA_BASE_URL: http://host.docker.internal:11434
+      LLM_MODEL: qwen2.5:7b-instruct
+      EMBED_MODEL: nomic-embed-text
+      SEARCH_CONFIG: ${SEARCH_CONFIG:-baseline}
+      ALLOW_EVAL_TOKENS: "1"
+    volumes:
+      - ./data:/data:ro
+      - ./conf:/srv/conf:ro
+      - ./prompts:/srv/prompts:ro
+      - ./results:/srv/results
+    extra_hosts: ["host.docker.internal:host-gateway"]
+    depends_on:
+      postgres: {condition: service_healthy}
+      domain_service: {condition: service_healthy}
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request,sys; sys.exit(0 if urllib.request.urlopen('http://localhost:8000/health').status==200 else 1)"]
+      interval: 5s
+      timeout: 3s
+      retries: 15
+
+  jaeger:
+    image: jaegertracing/all-in-one:1.57
+    ports: ["16686:16686", "4318:4318"]
+    environment: {COLLECTOR_OTLP_ENABLED: "true"}
+
+volumes:
+  pgdata:

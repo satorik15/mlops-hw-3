@@ -1,0 +1,9 @@
+{
+  "config": "candidate",
+  "cases_path": "/srv/tests/cases_custom.jsonl",
+  "attempts": 2,
+  "total_runs": 24,
+  "passed": 16,
+  "success_rate": 0.6667,
+  "source_recall_rate": 0.8462
+}

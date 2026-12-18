@@ -1,0 +1,10 @@
+name: qwen2.5:7b-instruct
+embedding_model: nomic-embed-text
+temperature: 0
+provider_timeout_seconds: 60
+max_output_tokens: 350
+price_input_per_million: null
+price_output_per_million: null
+price_currency: null
+price_date: null
+price_source: local_ollama_tokens_estimated_no_monetary_cost

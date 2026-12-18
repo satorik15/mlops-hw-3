@@ -1,0 +1,37 @@
+{
+  "request_id": "ed940626-22a7-4096-af10-ad0a82aa9f40",
+  "run": {
+    "request_id": "ed940626-22a7-4096-af10-ad0a82aa9f40",
+    "conversation_id": "8651676e-6367-45bc-ba6a-5ad5c4a2af3b",
+    "user_id": "alice",
+    "config_version": "baseline-v1",
+    "model": "qwen2.5:7b-instruct",
+    "prompt_version": "1",
+    "state": "error",
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "tokens_estimated": false,
+    "ttft_ms": null,
+    "total_ms": 58.63,
+    "retries": 0,
+    "cost_usd": 0.0,
+    "cost_note": "local_ollama_no_monetary_cost",
+    "created_at": "2026-12-18 17:19:11.497559+00:00"
+  },
+  "traces": [
+    {
+      "kind": "memory_search",
+      "payload": {
+        "memories": []
+      },
+      "created_at": "2026-12-18 17:19:11.484819+00:00"
+    },
+    {
+      "kind": "error",
+      "payload": {
+        "error": "name 'llm_call' is not defined"
+      },
+      "created_at": "2026-12-18 17:19:11.492782+00:00"
+    }
+  ]
+}

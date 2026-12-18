@@ -1,0 +1,9 @@
+{
+  "config": "candidate",
+  "cases_path": "/data/cases_eval.jsonl",
+  "attempts": 2,
+  "total_runs": 48,
+  "passed": 33,
+  "success_rate": 0.6875,
+  "source_recall_rate": 1.0
+}

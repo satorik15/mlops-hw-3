@@ -1,0 +1,5 @@
+preset: baseline
+config_version: baseline-v1
+search:
+  strategy: baseline
+  rerank: false

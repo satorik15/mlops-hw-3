@@ -1,0 +1,15 @@
+defaults:
+  - data: default
+  - model: default
+  - retrieval: default
+  - runtime: default
+  - evaluation: default
+  - preset: baseline
+  - _self_
+
+prompts:
+  version: "1"
+  agent: agent.md
+  answer_grounding: answer_grounding.md
+  final_answer: final_answer.md
+tool_schema_version: "1"

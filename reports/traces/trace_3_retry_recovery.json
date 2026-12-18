@@ -1,0 +1,78 @@
+{
+  "request_id": "b7788b51-8c2d-49a9-aa8c-3384aa8500c3",
+  "run": {
+    "request_id": "b7788b51-8c2d-49a9-aa8c-3384aa8500c3",
+    "conversation_id": "a0326d22-c0f7-4397-9917-6d9743f57f00",
+    "user_id": "alice",
+    "config_version": "baseline-v1",
+    "model": "qwen2.5:7b-instruct",
+    "prompt_version": "1",
+    "state": "completed",
+    "tokens_in": 2006,
+    "tokens_out": 133,
+    "tokens_estimated": false,
+    "ttft_ms": 82648.58,
+    "total_ms": 85704.97,
+    "retries": 1,
+    "cost_usd": 0.0,
+    "cost_note": "local_ollama_no_monetary_cost",
+    "created_at": "2026-12-18 17:14:48.275332+00:00"
+  },
+  "traces": [
+    {
+      "kind": "memory_search",
+      "payload": {
+        "memories": []
+      },
+      "created_at": "2026-12-18 17:13:31.715061+00:00"
+    },
+    {
+      "kind": "llm_retry",
+      "payload": {
+        "error": "",
+        "attempt": 1
+      },
+      "created_at": "2026-12-18 17:14:31.094189+00:00"
+    },
+    {
+      "kind": "llm_call",
+      "payload": {
+        "model": "qwen2.5:7b-instruct",
+        "attempt": 2,
+        "estimated": false,
+        "tokens_in": "[REDACTED]",
+        "tokens_out": "[REDACTED]",
+        "tool_calls": [
+          "get_account"
+        ],
+        "duration_ms": 77253.08,
+        "first_token_ms": "[REDACTED]"
+      },
+      "created_at": "2026-12-18 17:14:47.686729+00:00"
+    },
+    {
+      "kind": "tool_call",
+      "payload": {
+        "args": {},
+        "name": "get_account",
+        "result_ok": true,
+        "duration_ms": 9.35
+      },
+      "created_at": "2026-12-18 17:14:47.699781+00:00"
+    },
+    {
+      "kind": "llm_call",
+      "payload": {
+        "model": "qwen2.5:7b-instruct",
+        "attempt": 1,
+        "estimated": false,
+        "tokens_in": "[REDACTED]",
+        "tokens_out": "[REDACTED]",
+        "tool_calls": [],
+        "duration_ms": 564.54,
+        "first_token_ms": "[REDACTED]"
+      },
+      "created_at": "2026-12-18 17:14:48.266726+00:00"
+    }
+  ]
+}
